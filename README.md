@@ -1,5 +1,9 @@
 # 🎬 Movie Catalogue – Flask + MongoDB App
 
+#WIREFRAME 
+![mongodbPLUSflask_wireframe](https://github.com/user-attachments/assets/5f047e24-5f3f-4573-aa9c-6eb5c0fbea44)
+
+
 This is a simple web-based movie catalog app built using **Flask** (Python backend) and **MongoDB** (NoSQL database). Users can:
 
 - Add movies with details like title, year, genre, director, rating (0–10), and actors.
@@ -84,3 +88,4 @@ movie_catalog/
 ## 🤝 Contributing
 
 Make a new branch and work on it Never merge direcly, since everyone has the admin permission.
+
