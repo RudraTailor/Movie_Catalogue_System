@@ -1,6 +1,6 @@
 # 🎬 Movie Catalogue – Flask + MongoDB App
 
-#WIREFRAME 
+# WIREFRAME 
 ![mongodbPLUSflask_wireframe](https://github.com/user-attachments/assets/5f047e24-5f3f-4573-aa9c-6eb5c0fbea44)
 
 
@@ -88,4 +88,5 @@ movie_catalog/
 ## 🤝 Contributing
 
 Make a new branch and work on it Never merge direcly, since everyone has the admin permission.
+
 
